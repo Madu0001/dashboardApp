@@ -1,0 +1,65 @@
+
+
+
+img {
+    weight: 40px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.sla {
+    display: flex;
+    padding-right: 10px
+}
+
+.texto1 {
+    display:flex;
+    justify-content: space-around;
+}
+.wish{
+    display:flex;
+    justify-content: space-around
+    
+}
+
+.blue{
+color: blue
+}
+
+.barra{
+    color: white
+}
+
+
+.cardazul {
+    ion-card {
+        background-color: blue;
+        border-radius: 20px;
+    };
+
+    ion-card-subtitle {
+        color: white
+    };
+
+    ion-card-title {
+        color: white
+    };
+
+    ion-card-content {
+        color: white
+    };
+}
+
+ion-card-list {
+    background-color: blue (255, 255, 255);
+    border-radius: 20px;
+}
+
+.cardbranco {
+    
+    .tamanho{
+        weight:50px;
+        height:50px
+    };
+}
+

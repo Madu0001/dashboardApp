@@ -1,17 +1,86 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
-    <ion-title>
-      Tab 1
-    </ion-title>
+    <div class="sla">
+      <ion-title>
+        Dashboard
+      </ion-title>
+      <img src="../../assets/icon/foto.jpg" alt="foto perfil">
+    </div>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 1</ion-title>
-    </ion-toolbar>
-  </ion-header>
 
-  <app-explore-container name="Tab 1 page"></app-explore-container>
-</ion-content>
+<ion-content [fullscreen]="true">
+  <div class="cardazul">
+    <ion-card>
+      <ion-card-header>
+        <ion-card-subtitle>January</ion-card-subtitle>
+        <ion-card-title>$600</ion-card-title>
+
+        <ion-card-content>
+          Daily spend target: $16,67
+        </ion-card-content>
+      </ion-card-header>
+    </ion-card>
+  </div>
+
+  <div class="texto1">
+    <p>DAILY SPENDS</p>
+    <div class="blue"><p>See all</p></div>
+  </div>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Card Title</ion-card-title>
+      <ion-card-subtitle>Card Subtitle</ion-card-subtitle>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-list>
+        <ion-item>
+          <ion-thumbnail slot="start">
+            <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
+          </ion-thumbnail>
+          <ion-label>Item</ion-label>
+        </ion-item>
+
+        <ion-item>
+          <ion-thumbnail slot="start">
+            <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
+          </ion-thumbnail>
+          <ion-label>Item</ion-label>
+        </ion-item>
+
+        <ion-item>
+          <ion-thumbnail slot="start">
+            <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
+          </ion-thumbnail>
+          <ion-label>Item</ion-label>
+        </ion-item>
+
+        <ion-item lines="none">
+          <ion-thumbnail slot="start">
+            <img alt="Silhouette of mountains" src="https://ionicframework.com/docs/img/demos/thumbnail.svg" />
+          </ion-thumbnail>
+          <ion-label>Item</ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+
+  <div class="wish">
+  <p>Wish list</p>
+  <div class="blue"><p>See all</p></div>
+  </div>
+
+
+<ion-tab-bar slot="bottom">
+ <p>click</p>
+</ion-tab-bar>
+
+
+<div class="header-content">
+<ion-button size:large>
+  <ion-icon name="heart-outline"></ion-icon>
+</ion-button>
+</div>
+ 
